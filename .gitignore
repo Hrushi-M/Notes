@@ -1,2 +1,103 @@
-# venv files in Examples
-Examples/ven/
+
+# ==============================
+# IDE & Editor Configurations
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==============================
+# AI Coding Tools
+# ==============================
+.obsidian/
+.claude/
+.codex/
+.cursor/
+.windsurf/
+.continue/
+.aider*
+.cline/
+.roo/
+
+# ==============================
+# Environment Variables & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+secrets/
+credentials/
+
+# ==============================
+# Virtual Environments
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ==============================
+# Dependencies
+# ==============================
+node_modules/
+vendor/
+bower_components/
+
+# ==============================
+# Build Outputs
+# ==============================
+dist/
+build/
+out/
+target/
+.next/
+.nuxt/
+.svelte-kit/
+coverage/
+
+# ==============================
+# Python Cache
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# ==============================
+# Logs & Temporary Files
+# ==============================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+
+# ==============================
+# OS Generated Files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Jupyter
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Package Manager
+# ==============================
+.npm/
+.pnpm-store/
+.yarn/
+
