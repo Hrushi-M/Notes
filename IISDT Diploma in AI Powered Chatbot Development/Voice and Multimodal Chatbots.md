@@ -60,6 +60,9 @@ flowchart LR
 > - **Google Assistant:** no longer supported on Android 9 and higher, iOS and Nest devices, "being mostly replaced by Gemini" ([Wikipedia: Google Assistant](https://en.wikipedia.org/wiki/Google_Assistant)).
 > - **Cortana:** "a deprecated and discontinued virtual assistant developed by Microsoft" ([Wikipedia: Cortana](https://en.wikipedia.org/wiki/Cortana_(virtual_assistant))).
 
+> [!tip] ✅ Use today instead
+> **Gemini** on Google devices. Treat Cortana as history: the source names no direct successor.
+
 ## Speech recognition (ASR)
 
 > [!note] Standard definition

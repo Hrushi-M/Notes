@@ -84,7 +84,10 @@ flowchart LR
 | Versioning | Basic | Versions and environments built in |
 
 > [!quote]- ⏭ Outdated, skip: the name "Dialogflow CX"
-> Google's CX docs now link to the "Conversational Agents console" ([Google Cloud: Dialogflow CX docs](https://cloud.google.com/dialogflow/cx/docs), checked Dec 2026). Same product, new name: search for "Conversational Agents" when you look for current guides.
+> Google's CX docs now link to the "Conversational Agents console" ([Google Cloud: Dialogflow CX docs](https://cloud.google.com/dialogflow/cx/docs), checked Dec 2026).
+
+> [!tip] ✅ Use today instead
+> Same product, new name: search for **Conversational Agents** in Google Cloud when you look for current guides.
 
 > [!example] A tested Dialogflow ES webhook (Flask 3, run locally on 2026-12-11)
 > ```python
@@ -226,7 +229,7 @@ Choose Lex when the rest of the system already runs on AWS (Lambda, DynamoDB, Am
 |---|---|
 | Customer service window | Free-form replies are allowed only in "an open 24-hour customer service window, which opens and resets with each user message" ([Meta: WhatsApp pricing](https://developers.facebook.com/docs/whatsapp/pricing)) |
 | Template messages | Outside the window, the business can only send pre-approved templates ("Your order #482 is ready") |
-| Opt-in | Users must agree before the business messages them first (Meta's business policy; not re-checked here) |
+| Opt-in | You need "opt-in permission from the recipient" before messaging them ([WhatsApp Business Messaging Policy](https://business.whatsapp.com/policy)) |
 
 > [!quote]- ⏭ Outdated, skip: "WhatsApp charges per conversation, in 24-hour blocks"
 > Meta's pricing page: "Effective July 1, 2025 – Meta charges on a **per-message basis**" and "only for messages from businesses to users" ([Meta: WhatsApp pricing](https://developers.facebook.com/docs/whatsapp/pricing), checked Dec 2026).
@@ -236,7 +239,13 @@ Choose Lex when the rest of the system already runs on AWS (Lambda, DynamoDB, Am
 
 ### Facebook Messenger
 
-The course describes the same 24-hour idea: free-form replies within 24 hours of the user's last message, and message tags for a few allowed exceptions (not re-checked here).
+Messenger has the same window idea. Replies are free inside the **standard messaging window**; "For most user actions, it lasts 24 hours", and up to 7 days after a Click-to-Messenger ad. Outside it you need an allowed **message tag**, and tags "may not be used to send promotional content" ([Meta: Send messages](https://developers.facebook.com/docs/messenger-platform/send-messages), checked Dec 2026).
+
+> [!quote]- ⏭ Outdated, skip: the course's `post_purchase_update` message tag
+> "Effective April 27th, 2026, all API requests containing the Message Tags CONFIRMED_EVENT_UPDATE, ACCOUNT_UPDATE, and POST_PURCHASE_UPDATE will receive error code 100." ([Meta: Send messages](https://developers.facebook.com/docs/messenger-platform/send-messages))
+
+> [!tip] ✅ Use today instead
+> For order updates outside the window, use **Utility Messages**: pre-approved templates "that include orders, account updates, and appointments". For a human taking over, the Human Agent tag allows replies "within a 7-day period" (same page).
 
 > [!quote]- ⏭ Outdated, skip: `https://graph.facebook.com/v12.0/me/messages`
 > The course's Messenger code pins Graph API **v12.0**. Meta lists v12.0 as released 14 September 2021 and available until **8 February 2024**. The newest version is v26.0, released 29 July 2026 ([Meta: Graph API versions](https://developers.facebook.com/docs/graph-api/changelog/versions)).

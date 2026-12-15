@@ -171,7 +171,7 @@ fig.savefig("charts.png", dpi=100)
 
 > [!tip] ✅ Extra: interactive charts and the newer seaborn interface
 > - **Plotly** (`plotly.express`): hover, zoom and filter in the browser; good for dashboards. The course mentions it briefly.
-> - **`seaborn.objects`**: a newer, grammar-of-graphics style interface (`so.Plot(df, x=..., y=...).add(so.Dot())`), available in 0.13.2 (checked: `import seaborn.objects as so` works). Still marked experimental by seaborn (not re-checked here).
+> - **`seaborn.objects`**: a newer, grammar-of-graphics style interface (`so.Plot(df, x=..., y=...).add(so.Dot())`), available in 0.13.2 (checked: `import seaborn.objects as so` works). Still experimental: "The objects interface is currently experimental and incomplete." ([seaborn: objects interface](https://seaborn.pydata.org/tutorial/objects_interface.html))
 
 > [!example]- Dataset code: the made-up CanteenGo orders (used in Modules 3–6)
 > ```python

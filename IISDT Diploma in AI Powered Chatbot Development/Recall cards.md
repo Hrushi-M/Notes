@@ -69,6 +69,7 @@ Define Amazon Lex V2 (AWS)::An AWS service for building conversational interface
 WhatsApp customer service window?::Free-form replies are allowed only within 24 hours of the user's last message. Outside it, only pre-approved template messages.
 How does Meta charge for WhatsApp messages since July 2025?::Per message, by category and market, and only for messages from businesses to users.
 How do you check that a Meta webhook request is genuine?::Verify the X-Hub-Signature-256 header (a SHA-256 signature of the payload made with your app secret) before trusting the body.
+Which Messenger message tags stopped working on Apr 27, 2026?::CONFIRMED_EVENT_UPDATE, ACCOUNT_UPDATE and POST_PURCHASE_UPDATE now return error code 100. Order and account updates go through pre-approved Utility Messages templates.
 
 ## [[Programming for Chatbot Development]]
 

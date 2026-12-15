@@ -180,6 +180,9 @@ The course treats ChatGPT as one platform among many. Since 2023 it has become t
 > [!quote]- ⏭ Outdated, skip: "IBM Watson Assistant"
 > IBM's watsonx Assistant product page now redirects to **IBM watsonx Orchestrate**, described as "a comprehensive agent management platform" ([ibm.com, checked Dec 2026](https://www.ibm.com/products/watsonx-orchestrate)).
 
+> [!tip] ✅ Use today instead
+> Name **IBM watsonx Orchestrate** as IBM's current product, or pick a platform from [[Chatbot Frameworks and Platforms]].
+
 ## Steps to build a chatbot
 
 ```mermaid
@@ -228,6 +231,9 @@ flowchart LR
 > [!quote]- ⏭ Outdated, skip: the Babylon Health case study
 > The course presents the Babylon Health symptom-checker bot as a success story. Babylon's US branch filed for bankruptcy in August 2023 and the UK branch went into administration weeks later ([Wikipedia: Babylon Health](https://en.wikipedia.org/wiki/Babylon_Health)).
 
+> [!tip] ✅ Use today instead
+> Use Babylon as a warning, not a success story: a popular health bot still failed as a business. Check a case study's current status before you cite it.
+
 > [!question] Unverified
 > The course's other case studies (H&M's bot on Kik, Duolingo's chatbots) may also be discontinued; I couldn't verify their current status. Treat them as history, not current examples.
 
@@ -240,6 +246,9 @@ flowchart LR
 
 > [!quote]- ⏭ Outdated, skip: "Google Assistant" as the example assistant
 > On Android, iOS and Nest devices, Google Assistant is being mostly replaced by **Gemini** ([Wikipedia: Google Assistant](https://en.wikipedia.org/wiki/Google_Assistant)). More in [[Voice and Multimodal Chatbots]].
+
+> [!tip] ✅ Use today instead
+> Use **Gemini** as Google's example of a general-purpose assistant.
 
 ## Ethics, security and inclusion
 

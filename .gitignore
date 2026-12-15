@@ -1,5 +1,10 @@
 
 # ==============================
+# Private course material (transcripts, never public)
+# ==============================
+_private/
+
+# ==============================
 # IDE & Editor Configurations
 # ==============================
 .vscode/

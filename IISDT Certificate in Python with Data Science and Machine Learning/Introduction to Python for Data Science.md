@@ -98,7 +98,7 @@ flowchart LR
 ## Data types and structures
 
 > [!note] Standard definitions ([Python Tutorial](https://docs.python.org/3/tutorial/datastructures.html), [Glossary](https://docs.python.org/3/glossary.html))
-> - **List:** "The most versatile is the list, which can be written as a list of comma-separated values (items) between square brackets."
+> - **List:** "The most versatile is the list, which can be written as a list of comma-separated values (items) between square brackets." ([Python Tutorial: Lists](https://docs.python.org/3/tutorial/introduction.html#lists))
 > - **Tuple:** "A tuple consists of a number of values separated by commas"
 > - **Set:** "A set is an unordered collection with no duplicate elements."
 > - **Dictionary:** "think of a dictionary as a set of key: value pairs, with the requirement that the keys are unique (within one dictionary)."

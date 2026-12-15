@@ -99,13 +99,13 @@ flowchart LR
 | Random (current API) | `rng = np.random.default_rng(42)`, then `rng.integers(...)`, `rng.normal(...)` |
 
 > [!tip] ✅ Better alternative: the `Generator` random API
-> Older tutorials use `np.random.seed(42)` with `np.random.rand(...)`. NumPy now recommends `rng = np.random.default_rng(42)`: separate, reproducible generators instead of one hidden global state ([NumPy: Random sampling](https://numpy.org/doc/stable/reference/random/index.html), not re-checked here).
+> Older tutorials use `np.random.seed(42)` with `np.random.rand(...)`. NumPy now recommends `rng = np.random.default_rng(42)`: separate, reproducible generators instead of one hidden global state ([NumPy: Random sampling](https://numpy.org/doc/stable/reference/random/index.html): "users will create a Generator instance with default_rng"; the old `RandomState` is filed under "Legacy Generator").
 
 ## pandas: Series and DataFrame
 
-> [!note] Standard definitions ([pandas API reference](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html))
-> - **Series:** "One-dimensional ndarray with axis labels (including time series)."
-> - **DataFrame:** "Two-dimensional, size-mutable, potentially heterogeneous tabular data. Data structure also contains labeled axes (rows and columns)."
+> [!note] Standard definitions
+> - **Series:** "One-dimensional ndarray with axis labels (including time series)." ([pandas.Series](https://pandas.pydata.org/docs/reference/api/pandas.Series.html))
+> - **DataFrame:** "Two-dimensional, size-mutable, potentially heterogeneous tabular data. Data structure also contains labeled axes (rows and columns)." ([pandas.DataFrame](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html))
 
 > [!success] In simple words
 > A **DataFrame** is a spreadsheet in Python; each column is a **Series**. The **index** is the row labels.

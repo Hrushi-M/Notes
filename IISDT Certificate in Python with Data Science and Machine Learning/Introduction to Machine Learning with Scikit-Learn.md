@@ -203,7 +203,7 @@ Covered with a worked confusion matrix in [[Machine Learning and AI for Chatbots
 Details, tuning and cross-validation are in [[Supervised Learning Techniques]].
 
 > [!question] Did you know?
-> scikit-learn's own docs include a flowchart for choosing an estimator ("Choosing the right estimator"), sorted by data size and problem type. It's a good first stop when you don't know which model to try (not re-checked here).
+> scikit-learn's own docs include a flowchart for choosing an estimator ([Choosing the right estimator](https://scikit-learn.org/stable/machine_learning_map.html)). It's a good first stop when you don't know which model to try.
 
 ## Sources
 
