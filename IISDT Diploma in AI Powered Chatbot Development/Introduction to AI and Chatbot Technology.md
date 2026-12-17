@@ -41,7 +41,7 @@ flowchart LR
 ```
 
 > [!example] Running example: CanteenGo's chatbot (made up)
-> The college canteen app from [[The Software Development Lifecycle]] gets a chat assistant. Students type or say "one masala dosa, ready by 1 pm", ask "is the canteen open on Sunday?", or track their order.
+> The college canteen app from [[2. The Software Development Lifecycle]] gets a chat assistant. Students type or say "one masala dosa, ready by 1 pm", ask "is the canteen open on Sunday?", or track their order.
 
 ---
 

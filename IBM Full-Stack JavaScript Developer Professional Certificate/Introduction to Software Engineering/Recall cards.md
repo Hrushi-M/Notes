@@ -7,25 +7,7 @@ tags:
 
 #flashcards/ibm-intro-software-engineering
 
-## [[The Software Development Lifecycle]]
-
-Define software engineering (IEEE)::The application of a systematic, disciplined, quantifiable approach to the development, operation, and maintenance of software.
-Define software development lifecycle (ISTQB)::The activities performed at each phase in software development, and how they relate to one another logically and chronologically.
-Name the six SDLC phases in order::Planning, Design, Development, Testing, Deployment, Maintenance.
-Define quality (ISTQB)::The degree to which a work product satisfies stated and implied requirements.
-Functional vs non-functional requirement?::Functional says what the system does (a student can pay with UPI). Non-functional says how well it does it (the menu loads in under 2 s).
-SRS vs URS vs SysRS?::SRS: what the software must do. URS: what users need, in business language. SysRS: the whole system, including hardware and other systems.
-Define sequential development model (ISTQB)::A type of software development lifecycle model in which a complete system is developed in a linear way of several discrete and successive phases with no overlap between them.
-What does the V-model pair up?::Each development phase with a test level: business requirements with acceptance testing, system requirements with system testing, architecture with integration testing, module design with component testing.
-Define iterative development model (ISTQB)::A type of software development lifecycle model in which the component or system is developed through a series of repeated cycles.
-State the four Agile Manifesto values::Individuals and interactions over processes and tools; working software over comprehensive documentation; customer collaboration over contract negotiation; responding to change over following a plan.
-In SemVer MAJOR.MINOR.PATCH, when do you increment each?::MAJOR for incompatible API changes, MINOR for added functionality in a backward compatible manner, PATCH for backward compatible bug fixes.
-Define testing (ISTQB)::The process within the software development lifecycle that evaluates the quality of a component or system and related work products.
-Name the four test levels from smallest to largest::Component (unit), integration, system, acceptance.
-Define regression testing (ISTQB)::A type of change-related testing to detect whether defects have been introduced or uncovered in unchanged areas of the software.
-Product Owner vs Scrum Master?::The Product Owner is accountable for maximizing the value of the product. The Scrum Master is accountable for establishing Scrum as defined in the Scrum Guide.
-
-## [[Introduction to Software Development]]
+## [[1. Introduction to Software Development]]
 
 Define static site (MDN)::One that returns the same hard-coded content from the server whenever a particular resource is requested.
 Front end vs back end?::The front end runs on the user's device (what they see and touch). The back end runs on the server (logic, data, security).
@@ -43,7 +25,24 @@ Continuous integration vs continuous delivery?::CI merges and automatically buil
 Which editors from the course are discontinued?::Atom (archived Dec 15, 2022) and Brackets (Adobe ended support Sep 1, 2021).
 MEAN vs MERN vs MEVN?::Same MongoDB, Express and Node.js back end; the front end is Angular, React or Vue.js respectively.
 
-## [[Basics of Programming]]
+## [[2. The Software Development Lifecycle]]
+
+Define software engineering (IEEE)::The application of a systematic, disciplined, quantifiable approach to the development, operation, and maintenance of software.
+Define software development lifecycle (ISTQB)::The activities performed at each phase in software development, and how they relate to one another logically and chronologically.
+Name the six SDLC phases in order::Planning, Design, Development, Testing, Deployment, Maintenance.
+Define quality (ISTQB)::The degree to which a work product satisfies stated and implied requirements.
+Functional vs non-functional requirement?::Functional says what the system does (a student can pay with UPI). Non-functional says how well it does it (the menu loads in under 2 s).
+SRS vs URS vs SysRS?::SRS: what the software must do. URS: what users need, in business language. SysRS: the whole system, including hardware and other systems.
+Define sequential development model (ISTQB)::A type of software development lifecycle model in which a complete system is developed in a linear way of several discrete and successive phases with no overlap between them.
+What does the V-model pair up?::Each development phase with a test level: business requirements with acceptance testing, system requirements with system testing, architecture with integration testing, module design with component testing.
+Define iterative development model (ISTQB)::A type of software development lifecycle model in which the component or system is developed through a series of repeated cycles.
+State the four Agile Manifesto values::Individuals and interactions over processes and tools; working software over comprehensive documentation; customer collaboration over contract negotiation; responding to change over following a plan.
+In SemVer MAJOR.MINOR.PATCH, when do you increment each?::MAJOR for incompatible API changes, MINOR for added functionality in a backward compatible manner, PATCH for backward compatible bug fixes.
+Define testing (ISTQB)::The process within the software development lifecycle that evaluates the quality of a component or system and related work products.
+Name the four test levels from smallest to largest::Component (unit), integration, system, acceptance.
+Define regression testing (ISTQB)::A type of change-related testing to detect whether defects have been introduced or uncovered in unchanged areas of the software.
+Product Owner vs Scrum Master?::The Product Owner is accountable for maximizing the value of the product. The Scrum Master is accountable for establishing Scrum as defined in the Scrum Guide.
+## [[3. Basics of Programming]]
 
 Compiler vs interpreter?::A compiler translates the whole program before it runs. An interpreter translates and runs it as it goes.
 Why is "compiled vs interpreted" blurry?::Java and Python both compile to bytecode first, which is then interpreted or JIT-compiled.

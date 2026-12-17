@@ -33,7 +33,7 @@ flowchart LR
 ```
 
 > [!example] Running example: CanteenGo's sales data (made up)
-> The college canteen app from [[The Software Development Lifecycle]] now records every order: item, price, quantity, time, wait time and rating. This course uses that data to answer real questions. *Which items make the most money? When is the rush? Can we predict the wait time?*
+> The college canteen app from [[2. The Software Development Lifecycle]] now records every order: item, price, quantity, time, wait time and rating. This course uses that data to answer real questions. *Which items make the most money? When is the rush? Can we predict the wait time?*
 
 ---
 
